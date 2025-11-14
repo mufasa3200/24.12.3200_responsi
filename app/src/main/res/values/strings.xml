@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">MyNotes</string>
+
+    <string name="nama_mahasiswa">Muhammad Faruq Sulaiman</string>
+    <string name="nim_mahasiswa">24.12.3200</string>
+
+    <string name="menu_home">Home</string>
+    <string name="menu_about">Tentang</string>
+
+    <string name="about_page_title">Tentang Aplikasi</string>
+    <string name="dibuat_oleh">Dibuat Oleh:</string>
+
+    <string name="tambah_catatan_title">Catatan Baru</string>
+    <string name="hint_judul">Judul Catatan</string>
+    <string name="hint_isi">Isi Catatan</string>
+    <string name="label_prioritas">Tingkat Prioritas:</string>
+    <string name="prioritas_penting">Penting</string>
+    <string name="prioritas_normal">Normal</string>
+    <string name="prioritas_rendah">Rendah</string>
+    <string name="tombol_simpan">Simpan</string>
+
+    <string name="detail_catatan_title">Detail Catatan</string>
+    <string name="label_judul">Judul:</string>
+    <string name="label_isi">Isi:</string>
+    <string name="label_prioritas_detail">Tingkat Prioritas:</string>
+</resources>
